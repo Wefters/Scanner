@@ -20,11 +20,22 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@wefterjs/core": "^0.0.1"
+    "@wefterjs/core": "^1.0.0"
   },
   "devDependencies": {
     "jsdom": "^25.0.0",
     "typescript": "^5.6.0",
     "vitest": "^2.1.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wefters/Plugins.git",
+    "directory": "Scanner"
+  },
+  "license": "MIT",
+  "author": "Sandip Ghimire",
+  "homepage": "https://github.com/Wefters/Plugins#readme",
+  "bugs": {
+    "url": "https://github.com/Wefters/Plugins/issues"
   }
 }
