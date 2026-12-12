@@ -1,5 +1,8 @@
 {
   "name": "scanner",
+  "manifestVersion": 1,
+  "wefter": ">=1.0 <2",
+  "platforms": ["android", "ios"],
   "permissions": {
     "android": ["android.permission.CAMERA", "android.permission.VIBRATE"],
     "ios": {

@@ -261,7 +261,7 @@ final class ScannerPlugin: WefterPlugin {
 }
 
 /// Dims the camera preview outside the scan area and draws its corner brackets.
-final class ViewfinderOverlayView: UIView {
+final class ScannerViewfinderOverlayView: UIView {
 
     private static let successColor = UIColor(red: 0.20, green: 0.83, blue: 0.60, alpha: 1)
     private static let cornerRadius: CGFloat = 24
@@ -282,7 +282,7 @@ final class ViewfinderOverlayView: UIView {
         layer.addSublayer(borderLayer)
 
         pulseLayer.fillColor = UIColor.clear.cgColor
-        pulseLayer.strokeColor = ViewfinderOverlayView.successColor.cgColor
+        pulseLayer.strokeColor = ScannerViewfinderOverlayView.successColor.cgColor
         pulseLayer.lineWidth = 4
         pulseLayer.opacity = 0
         layer.addSublayer(pulseLayer)
@@ -303,7 +303,7 @@ final class ViewfinderOverlayView: UIView {
             height: side
         )
         scanWindowFrame = rect
-        borderLayer.path = UIBezierPath(roundedRect: rect, cornerRadius: ViewfinderOverlayView.cornerRadius).cgPath
+        borderLayer.path = UIBezierPath(roundedRect: rect, cornerRadius: ScannerViewfinderOverlayView.cornerRadius).cgPath
     }
 
     /// Flashes the brackets green, moving them onto the found code when its position is known.
@@ -348,7 +348,7 @@ final class ViewfinderOverlayView: UIView {
 }
 
 /// The square shown where the user tapped to focus.
-final class FocusIndicatorView: UIView {
+final class ScannerFocusIndicatorView: UIView {
 
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -385,7 +385,7 @@ final class FocusIndicatorView: UIView {
 }
 
 /// A horizontal slider for the camera zoom, drawn by hand.
-final class CameraZoomSliderView: UIView {
+final class ScannerCameraZoomSliderView: UIView {
 
     var minValue: CGFloat = 1.0
     var maxValue: CGFloat = 3.0
@@ -515,14 +515,14 @@ final class ScannerViewController: UIViewController, AVCaptureMetadataOutputObje
     private let torchButton = UIButton(type: .system)
     private let galleryButton = UIButton(type: .system)
     private var promptLabel: UILabel?
-    private let viewfinderOverlay = ViewfinderOverlayView()
-    private let focusIndicatorView = FocusIndicatorView()
+    private let viewfinderOverlay = ScannerViewfinderOverlayView()
+    private let focusIndicatorView = ScannerFocusIndicatorView()
     private let impactFeedback = UIImpactFeedbackGenerator(style: .medium)
     private var timeoutWorkItem: DispatchWorkItem?
     private var cameraAvailable = true
     private let cameraUnavailableView = UIStackView()
 
-    private let zoomSliderView = CameraZoomSliderView()
+    private let zoomSliderView = ScannerCameraZoomSliderView()
     private let zoomValueLabel = UILabel()
     private var zoomLowerBound: CGFloat = 1.0
     private var zoomUpperBound: CGFloat = 3.0
