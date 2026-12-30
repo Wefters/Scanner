@@ -1,6 +1,9 @@
 {
   "name": "@wefterjs/scanner",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "keywords": [
+    "wefter-plugin"
+  ],
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -19,10 +22,11 @@
     "build": "tsc -p tsconfig.json",
     "test": "vitest run"
   },
-  "dependencies": {
-    "@wefterjs/core": "^1.0.0"
+  "peerDependencies": {
+    "@wefterjs/core": "^1.1.0"
   },
   "devDependencies": {
+    "@wefterjs/core": "^1.0.0",
     "jsdom": "^25.0.0",
     "typescript": "^5.6.0",
     "vitest": "^2.1.9"

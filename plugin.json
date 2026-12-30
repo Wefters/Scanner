@@ -1,7 +1,16 @@
 {
   "name": "scanner",
+  "manifestVersion": 1,
+  "wefter": ">=1.1 <2",
+  "platforms": [
+    "android",
+    "ios"
+  ],
   "permissions": {
-    "android": ["android.permission.CAMERA", "android.permission.VIBRATE"],
+    "android": [
+      "android.permission.CAMERA",
+      "android.permission.VIBRATE"
+    ],
     "ios": {
       "NSCameraUsageDescription": "Used to scan barcodes and QR codes."
     }
@@ -17,7 +26,15 @@
       "proguardRules": "-keep class com.google.mlkit.vision.barcode.** { *; }\n-keep class com.google.mlkit.vision.common.** { *; }"
     }
   },
-  "methods": ["scan", "stop", "checkPermissions", "requestPermissions"],
+  "methods": [
+    "scan",
+    "stop",
+    "checkPermissions",
+    "requestPermissions"
+  ],
   "hooks": [],
-  "events": ["scanner:codeScanned", "scanner:cancelled"]
+  "events": [
+    "scanner:codeScanned",
+    "scanner:cancelled"
+  ]
 }

@@ -7,11 +7,10 @@ settings:
 importers:
 
   .:
-    dependencies:
+    devDependencies:
       '@wefterjs/core':
         specifier: ^1.0.0
         version: 1.0.0
-    devDependencies:
       jsdom:
         specifier: ^25.0.0
         version: 25.0.1
