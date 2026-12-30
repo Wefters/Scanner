@@ -1,7 +1,9 @@
 {
   "name": "@wefterjs/scanner",
   "version": "1.1.0",
-  "keywords": ["wefter-plugin"],
+  "keywords": [
+    "wefter-plugin"
+  ],
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -21,7 +23,7 @@
     "test": "vitest run"
   },
   "peerDependencies": {
-    "@wefterjs/core": "^1.0.0"
+    "@wefterjs/core": "^1.1.0"
   },
   "devDependencies": {
     "@wefterjs/core": "^1.0.0",
